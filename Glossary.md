@@ -1,7 +1,3 @@
-## Code of Conduct
-
-At Civilizer, we are committed to fostering an open and welcoming community. The following Code of Conduct outlines our expectations for participant behavior as well as the steps for reporting unacceptable behavior.
-
 ### 1. Our Pledge
 
 We pledge to act and interact in ways that contribute to an open, welcoming, diverse, inclusive, and healthy community. We respect all contributors regardless of age, body size, visible or invisible disability, ethnicity, gender identity and expression, level of experience, nationality, personal appearance, race, religion, or sexual identity and orientation.
