@@ -1,5 +1,3 @@
-## FAQ
-
 Welcome to the Frequently Asked Questions (FAQ) section of the Civilizer library. Here, we have compiled answers to some of the most common questions we receive from our users.
 
 ### 1. What is the Civilizer library?
