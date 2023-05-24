@@ -1,5 +1,3 @@
-## Contributing
-
 Thank you for your interest in contributing to the Civilizer library! We welcome all contributions that improve the project and make it easier for our community to onboard and validate primitive data types. Below, you will find a set of guidelines for contributing.
 
 ### How to Contribute
