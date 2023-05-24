@@ -1,5 +1,3 @@
-## Tutorials
-
 Welcome to the Tutorials section of the Civilizer library. Here, you will find a series of hands-on examples and walkthroughs designed to help you understand the key concepts and usage patterns of the library.
 
 ### Tutorial 1: Civilizing a RealNumber
