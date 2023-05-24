@@ -1,5 +1,3 @@
-## API Reference
-
 Welcome to the API Reference page. Here you'll find detailed descriptions of the key interfaces and classes of the Civilizer library. Each interface or class is accompanied by its brief explanation, properties, and methods, along with usage examples when applicable.
 
 ### 1. Civilizable<PRIMITIVE>
