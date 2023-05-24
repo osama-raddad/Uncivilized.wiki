@@ -1,5 +1,3 @@
-## Home
-
 Welcome to the Civilizer library - a robust toolkit designed to combat Primitive Obsession in software development. Our library provides a standard and effective approach to onboarding and validating primitive data types at the edge of your system, transforming them into more complex, useful objects. This enhancement in data handling can help eliminate ambiguity, reduce potential bugs, and improve the overall clarity of your code.
 
 ### Overview
