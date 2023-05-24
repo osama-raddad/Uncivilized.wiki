@@ -1,6 +1,6 @@
 Welcome to the Tutorials section of the Civilizer library. Here, you will find a series of hands-on examples and walkthroughs designed to help you understand the key concepts and usage patterns of the library.
 
-### Tutorial 1: Civilizing a RealNumber
+### Civilizing a RealNumber
 
 Let's start with the basic example of using the RealNumberCivilizer. The aim is to take a `String` primitive and transform it into a `RealNumber` object:
 
@@ -17,7 +17,7 @@ try {
 
 In this example, if the `String` can be parsed as a `Double`, the Civilizer will transform it into a `RealNumber` object. If not, an `IllegalArgumentException` will be thrown.
 
-### Tutorial 2: Custom Civilizer
+### Custom Civilizer
 
 The real power of the Civilizer library is its extensibility. You can easily define your own civilizers for different types of data. Let's consider an example where we create a `EmailCivilizer` that transforms a `String` primitive into an `Email` object:
 
@@ -43,7 +43,7 @@ try {
 
 Here, if the `String` contains an "@" symbol, it's considered a valid email and is transformed into an `Email` object.
 
-## Tutorial 3: Civilizing a PositiveInteger
+## Civilizing a PositiveInteger
 
 Let's create a `PositiveIntegerCivilizer` that transforms a `String` primitive into a `PositiveInteger` object if the `String` can be parsed as a positive integer:
 
@@ -65,7 +65,7 @@ try {
 }
 ```
 
-## Tutorial 4: Civilizing a ValidURL
+## Civilizing a ValidURL
 
 Let's create a `URLCivilizer` that transforms a `String` primitive into a `ValidURL` object if the `String` can be parsed as a valid URL:
 
@@ -89,7 +89,7 @@ try {
 }
 ```
 
-## Tutorial 5: Civilizing an AlphabeticString
+## Civilizing an AlphabeticString
 
 Let's create an `AlphabeticStringCivilizer` that transforms a `String` primitive into an `AlphabeticString` object if the `String` only contains alphabetic characters:
 
@@ -111,7 +111,7 @@ try {
 }
 ```
 
-## Tutorial 6: Civilizing a DateString
+## Civilizing a DateString
 
 Let's create a `DateStringCivilizer` that transforms a `String` primitive into a `DateString` object if the `String` can be parsed as a date in the format "yyyy-MM-dd":
 
@@ -137,7 +137,7 @@ try {
 }
 ```
 
-## Tutorial 7: Civilizing a BinaryString
+## Civilizing a BinaryString
 
 Let's create a `BinaryStringCivilizer` that transforms a `String` primitive into a `BinaryString` object if the `String` only contains binary digits (0 and 1):
 
@@ -159,7 +159,7 @@ try {
 }
 ```
 
-## Advanced Tutorial 1: Using Generics
+##  Using Generics
 
 In this tutorial, we're going to look at a generic Civilizer. This can be useful when you want to use the same set of rules for multiple types.
 
@@ -185,7 +185,7 @@ println(intCivilizer of 5)  // Success
 println(stringCivilizer of "5")  // Success
 ```
 
-## Advanced Tutorial 2: Combining Civilizers
+## Combining Civilizers
 
 In this tutorial, we'll look at how you can combine Civilizers to create more complex validation rules.
 
@@ -217,7 +217,7 @@ println(combinedCivilizer of 5)  // Failure
 println(combinedCivilizer of 6)  // Success
 ```
 
-## Advanced Tutorial 3: Civilizing Complex Objects
+## Civilizing Complex Objects
 
 In this tutorial, we'll create a Civilizer that civilizes complex objects.
 
@@ -247,7 +247,7 @@ println(personCivilizer of Person("John Doe", 17))  // Failure
 println(personCivilizer of Person("John Doe", 18))  // Success
 ```
 
-## Advanced Tutorial 4: Using the Builder Pattern with Civilizers
+## Using the Builder Pattern with Civilizers
 
 In this tutorial, we'll see how to use the builder pattern to create complex Civilizer objects.
 
@@ -286,7 +286,7 @@ println(complexCivilizer of null)  // Failure
 println(complexCivilizer of "Not null")  // Success
 ```
 
-## Advanced Tutorial 5: Customizing the Civilizer Response
+## Customizing the Civilizer Response
 
 In this tutorial, we'll see how we can customize the response of a Civilizer to give more detailed error messages.
 
@@ -325,7 +325,7 @@ println((errorCollectingCivilizer of null)?.errors)  // ["Value was null"]
 println((errorCollectingCivilizer of "Not null")?.errors)  // []
 ```
 
-## Real-World Tutorial 1: Validating Email Addresses
+## Validating Email Addresses
 
 In this example, we will validate email addresses. Email validation is a common scenario in many applications.
 
@@ -355,7 +355,7 @@ val email: Email = emailCivilizer.of("test@example.com")
 println("${email.value} is ${email::class.qualifiedName}")
 ```
 
-## Real-World Tutorial 2: Password Strength Validation
+## Password Strength Validation
 
 A very common use case is to check the strength of a password. We can use Civilizable and Rule to implement a password strength checker.
 
@@ -381,7 +381,7 @@ val password: Password = passwordCivilizer.of("weakpass")
 println("${password.value} is ${password::class.qualifiedName}")
 ```
 
-## Real-World Tutorial 3: Validating User Input
+## Validating User Input
 
 A common requirement in application development is to validate user input. In this example, we will check if a user's age input is within a certain range.
 
@@ -407,7 +407,7 @@ val age: Age = ageCivilizer.of("17")
 println("${age.value} is ${age::class.qualifiedName}")
 ```
 
-## Real-World Tutorial 4: Validating Credit Card Numbers
+## Validating Credit Card Numbers
 
 Validating a credit card number can be useful in many applications. This example will check if the card number is of a valid length.
 
@@ -435,7 +435,7 @@ val card: CreditCard = cardCivilizer.of("1234 5678 9012 3456")
 println("${card.value} is ${card::class.qualifiedName}")
 ```
 
-## Tutorial 8: Civilizing a PhoneNumber
+## Civilizing a PhoneNumber
 
 Let's create a `PhoneNumberCivilizer` that transforms a `String` primitive representing a phone number into a `PhoneNumber` object. We will override the `value` property to be of type `Long` instead of `String`:
 
@@ -457,7 +457,7 @@ try {
 }
 ```
 
-## Tutorial 9: Civilizing a Coordinate
+## Civilizing a Coordinate
 
 Let's create a `CoordinateCivilizer` that transforms a pair of latitude and longitude values into a `Coordinate` object. We will override the `value` property to be of type `Pair<Double, Double>`:
 
@@ -484,7 +484,7 @@ try {
 }
 ```
 
-## Tutorial 10: Civilizing a CurrencyAmount
+## Civilizing a CurrencyAmount
 
 Let's create a `CurrencyAmountCivilizer` that transforms a decimal value representing a currency amount into a `CurrencyAmount` object. We will override the `value` property to be of type `BigDecimal`:
 
@@ -517,7 +517,7 @@ try {
 }
 ```
 
-## Tutorial 11: Civilizing a BooleanFlag
+## Civilizing a BooleanFlag
 
 Let's create a `BooleanFlagCivilizer` that transforms a boolean value represented as a `String` into a `BooleanFlag` object. We will override the `value` property to be of type `Boolean`:
 
