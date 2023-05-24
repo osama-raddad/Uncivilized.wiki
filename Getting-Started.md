@@ -1,5 +1,3 @@
-## Getting Started
-
 Welcome to the Getting Started guide of the Civilizer library! If you're new to Civilizer, this page will provide you with the essentials to hit the ground running. Let's get started.
 
 ### Installation
